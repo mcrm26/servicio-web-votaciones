@@ -1,0 +1,6 @@
+{
+  "alias": "maria rivera",
+  "proyecto": "sistema de votaciones electorales",
+  "descripcion": "sistema web de votaciones con registro e inicio de sesion por roles (votante y administrador), emision de votos mediante procedimientos almacenados y triggers en base de datos, consulta de conteo en histograma y gestion administrativa de partidos politicos.",
+  "tecnologias": ["HTML", "CSS", "PHP", "MySQL"]
+}
